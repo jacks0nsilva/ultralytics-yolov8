@@ -1,0 +1,19 @@
+# Ultralytics 🚀 Licença AGPL-3.0 - https://ultralytics.com/license
+
+# Modelo de detecção de objetos YOLOv8 da Ultralytics com saídas P3/8 - P5/32
+# Documentação do modelo: https://docs.ultralytics.com/models/yolov8
+# Documentação da tarefa (detecção): https://docs.ultralytics.com/tasks/detect
+
+# Conjuntos de treino/validação/teste podem ser definidos como:
+# 1) Diretório: caminho/para/imagens
+# 2) Arquivo de texto: caminho/para/imagens.txt
+# 3) Lista: [caminho/para/imagens1, caminho/para/imagens2, ...]
+
+path: ./datasets/ # Diretório raiz do dataset
+train: teste/train # Imagens de treino (relativo ao 'path') — 128 imagens
+val: teste/train # Imagens de validação (relativo ao 'path') — 128 imagens [aqui usei o mesmo que o treino, mas você pode usar outro conjunto de imagens]
+test: # Imagens de teste (opcional) — você pode deixar em branco ou adicionar depois
+
+# Nomes das classes que o modelo irá aprender a detectar
+names:
+  0: class_name # Classe 0 chamada "class_name" [substitua por nomes reais]
